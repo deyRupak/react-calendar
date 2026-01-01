@@ -1,0 +1,45 @@
+.calendar {
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: sans-serif;
+  padding: 8px;
+}
+
+.calendar-input {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+
+.calendar-header {
+  text-align: center;
+  padding: 6px 0;
+  font-weight: 600;
+  border-bottom: 1px solid #ddd;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.calendar-day-header {
+  text-align: center;
+  font-weight: 500;
+  padding: 6px 0;
+}
+
+.calendar-cell {
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calendar-cell.selected {
+  background-color: #2563eb;
+  color: #fff;
+  border-radius: 50%;
+}
